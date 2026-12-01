@@ -3,8 +3,8 @@ import { appBaseUrl } from "@/lib/app-url";
 import { getAppChangelog } from "@/lib/content";
 
 const websites = [
-  { name: "Reqlit", tagline: "收集用户反馈，分享产品计划与更新", logo: "/apps/reqlit/icon.svg", href: "https://reqlit.com/", platform: "Web" },
-  { name: "Piezora", tagline: "创作与发行小册、订阅小报的平台", logo: "/apps/piezora/icon.svg", href: "https://piezora.com/", platform: "Web" },
+  { name: "Reqlit", tagline: "收集用户反馈，分享产品计划与更新", logo: "/apps/reqlit/icon.png", href: "https://reqlit.com/", platform: "Web" },
+  { name: "Piezora", tagline: "创作与发行小册、订阅小报的平台", logo: "/apps/piezora/icon.png", href: "https://piezora.com/", platform: "Web" },
 ];
 
 type Project = Pick<AppConfig, "name" | "tagline" | "logo" | "platform"> & {
