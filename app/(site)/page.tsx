@@ -1,7 +1,6 @@
 import Link from "next/link";
 import { ProjectList } from "@/components/app/project-list";
 import { BlogList } from "@/components/blog/blog-list";
-import { getAllApps } from "@/lib/apps";
 import { getBlogPosts } from "@/lib/content";
 import { buildMetadata } from "@/lib/seo";
 import { JsonLd } from "@/components/seo/json-ld";
@@ -23,7 +22,7 @@ export default function HomePage() {
       </section>
       <section className="home-section" aria-labelledby="projects-title">
         <div className="section-heading"><h2 id="projects-title">正在做的项目</h2><Link href="/apps">全部项目 <span aria-hidden="true">↗</span></Link></div>
-        <ProjectList apps={getAllApps()} />
+        <ProjectList />
       </section>
     </div>
   );

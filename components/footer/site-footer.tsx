@@ -15,6 +15,7 @@ export function SiteFooter() {
             <Link href="/blog">博客</Link>
             <Link href="/apps">项目</Link>
             <Link href="/friends">友链</Link>
+            <Link href="/sitemap">站点地图</Link>
           </nav>
           <nav aria-label="页脚社交媒体" className="footer-link-group">
             <span className="footer-group-label">社交</span>

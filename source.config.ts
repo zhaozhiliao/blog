@@ -63,6 +63,7 @@ export const appChangelog = defineCollections({
 
 export default defineConfig({
   mdxOptions: {
+    remarkImageOptions: { useImport: false },
     rehypeCodeOptions: {
       themes: { light: "github-light", dark: "github-dark" },
     },

@@ -14,7 +14,7 @@ export function AppLogo({
   size = "md",
   className,
 }: {
-  app: AppConfig;
+  app: Pick<AppConfig, "name" | "logo">;
   size?: keyof typeof SIZES;
   className?: string;
 }) {
