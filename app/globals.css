@@ -162,7 +162,7 @@ h1, h2, h3 { text-wrap: pretty; }
 .creator-name { font-size: 15px; font-weight: 550; }
 .creator-body > p { margin-top: 4px; font-size: 14px; color: var(--fg-muted); }
 .creator-projects { display: flex; flex-wrap: wrap; gap: 12px 24px; margin-top: 20px; font-size: 13px; color: var(--fg-muted); }
-.creator-projects a { display: inline-flex; align-items: center; gap: 8px; }
+.creator-projects > :is(a, span) { display: inline-flex; align-items: center; gap: 8px; }
 .creator-name:hover, .creator-projects a:hover { text-decoration: underline; }
 .creator-social { font-size: 20px; line-height: 1.4; color: var(--fg-muted); }
 .creator-social:hover { color: var(--fg); }
