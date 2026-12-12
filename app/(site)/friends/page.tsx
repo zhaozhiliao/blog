@@ -22,6 +22,14 @@ export default function FriendsPage() {
             </div>
           </a>
         </li>
+        <li>
+          <a href="http://lianke.work" target="_blank" rel="noopener noreferrer" className="project-link">
+            <div>
+              <h2 className="text-base font-medium">练刻 <span aria-hidden="true">↗</span></h2>
+              <p>为教练设计的训练日历，方便排课、管理学员和记录课时。</p>
+            </div>
+          </a>
+        </li>
       </ul>
     </div>
   );
